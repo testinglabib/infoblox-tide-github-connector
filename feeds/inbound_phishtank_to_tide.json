@@ -4,6 +4,213 @@
     "record_type": "host",
     "record": [
       {
+        "host": "cloudbedshotels.org",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T11:55:03Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "app.rewinate.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T11:48:24Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "scanned.page",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T11:43:10Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "cjqvwypxdxwcppklgkew.supabase.co",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T11:39:21Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "support-utilisateurabonnementfamily.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T11:35:42Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro-lokalnie.juzone.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T11:34:56Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.allegrolokalnie.xyz",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T11:32:55Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "olx.allegrolokalnie.xyz",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T11:32:55Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "bncrdigital-op.bolt.host",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T11:30:36Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "drshare.online",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T11:13:58Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "prime-factu-11.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T10:42:08Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "prime-factu-10.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T10:07:12Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "marzipanfoundry.live",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T09:38:42Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "alkounrios.mystagingwebsite.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T09:11:07Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokainie.lynxcrack.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T09:07:46Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "gjdhdjhjhas.square.site",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T08:36:04Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.stormasia.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T07:56:30Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro-lokalnie.lynxcrack.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T07:28:55Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "huygejed.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T07:15:34Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "se.ti-sgaubruije.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T07:14:05Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalne.justfur.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T07:03:19Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "monespace01.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T06:45:28Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "monespace04.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-08T06:33:44Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "allegro-lokalnie.atlasteal.cfd",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -242,213 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-08T00:34:10Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "readable-works-198325.framer.app",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T23:51:09Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.olx-of3rta985723.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T23:48:43Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "olx.postlots.top",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T23:37:32Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.olx-of3rta985723.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T23:35:31Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "rw2759.craftum.io",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T23:26:32Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.postlots.top",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T23:20:09Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "www.allegrolokalnie.bighome.cfd",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T23:19:32Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "orange-reunion-v2.webflow.io",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T23:15:29Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "security-server-stat-3i07.bolt.host",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T23:14:05Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "pretty-keep-111365.framer.app",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T23:09:55Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "monespace03.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T23:07:57Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "monespace02.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T22:16:26Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "haritrade.rs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T21:19:57Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.id-rbjh6ghf3j.rest",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T21:16:10Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.pl-412kk42.cfd",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T20:34:44Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro-lokalnie.buylog.cfd",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T20:31:43Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "www.allegro.micro-47.cfd",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T20:06:55Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.shiftbudget.cfd",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T19:23:15Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "bandigitalbe2026gestiones.thsite.top",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T19:19:44Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "considerate-marketing-034963.framer.app",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T19:01:19Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "conexion-digital-2026-web.thsite.top",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T18:55:27Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "aserfvb.cfd",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T18:55:08Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "sjfurle.cfd",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-07T18:55:04Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
