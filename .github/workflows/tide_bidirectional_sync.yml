@@ -1,0 +1,66 @@
+name: Infoblox TIDE <-> PhishTank Bi-Directional Sync
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_inbound_records:
+        description: "Jumlah maksimal IOC dari PhishTank ke TIDE"
+        required: false
+        default: "50"
+      tide_outbound_limit:
+        description: "Jumlah maksimal IOC yang ditarik dari TIDE ke GitHub"
+        required: false
+        default: "100"
+      tide_outbound_class:
+        description: "Filter Threat Class dari TIDE (contoh: Phishing, atau kosongkan untuk semua)"
+        required: false
+        default: "Phishing"
+  schedule:
+    # Jalan otomatis setiap 6 jam sekali
+    - cron: "0 */6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  bidirectional-threat-sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 1. Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: 2. Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 3. Install Dependencies
+        run: pip install -r requirements.txt
+
+      - name: 4. [INBOUND] Pull PhishTank & Push to Infoblox TIDE
+        env:
+          INFOBLOX_API_KEY: ${{ secrets.INFOBLOX_API_KEY }}
+          INFOBLOX_TIDE_PROFILE: ${{ secrets.INFOBLOX_TIDE_PROFILE }}
+          PHISHTANK_APP_KEY: ${{ secrets.PHISHTANK_APP_KEY }}
+          MAX_RECORDS: ${{ github.event.inputs.max_inbound_records || '50' }}
+        run: python scripts/sync_phishtank_to_tide.py
+
+      - name: 5. [OUTBOUND] Pull Active Threats from Infoblox TIDE to GitHub
+        env:
+          INFOBLOX_API_KEY: ${{ secrets.INFOBLOX_API_KEY }}
+          TIDE_RLIMIT: ${{ github.event.inputs.tide_outbound_limit || '100' }}
+          TIDE_THREAT_CLASS: ${{ github.event.inputs.tide_outbound_class || 'Phishing' }}
+        run: python scripts/sync_tide_to_github.py
+
+      - name: 6. Commit & Push Updated Feeds to GitHub Repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add feeds/
+          if git diff --staged --quiet; then
+            echo "Tidak ada perubahan feed baru untuk di-commit."
+          else
+            git commit -m "chore(tide-sync): update PhishTank inbound & Infoblox TIDE outbound feeds [UTC $(date -u +'%Y-%m-%d %H:%M')]"
+            git push
+          fi
