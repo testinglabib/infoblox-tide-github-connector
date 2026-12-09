@@ -4,6 +4,330 @@
     "record_type": "host",
     "record": [
       {
+        "host": "verify.zzdayao.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T06:59:00Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "verify.shuhuaplus.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T06:58:50Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "verify.heyuanchuang.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T06:58:40Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "verify.029sex.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T06:58:22Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "verify.jlingch.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T06:58:10Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "verify.mengxinbag.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T06:58:00Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "play-home-pg.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T06:57:25Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "rgcstr.click",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T06:55:06Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "jepebanget.xyz",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T06:55:06Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "illustror.ink",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T06:55:06Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "link.mktools.ink",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T06:54:17Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.bondeb.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T06:54:16Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "www-logowanie-epuap-gov-com.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T06:45:36Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokainie.fluid-88.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T05:00:21Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "www.allegro.perfamoria1847.world",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T04:19:15Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.prywantem32812899h9.buzz",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T01:55:25Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "rongjuekeji.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T01:36:35Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.iprow810201.skin",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T01:31:42Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro-lokalnie.steelyam.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T01:06:39Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.oglosz.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T01:05:29Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "security-server-stat-vzqx.bolt.host",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T00:45:15Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "docuslgn.icu",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T00:41:18Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "cr9695.craftum.io",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T00:38:28Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "myxfinittycomcast.square.site",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T00:36:15Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "xfnty-102907.square.site",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T00:35:50Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "jscreativespace.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T00:34:52Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.oficjalnie.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T00:33:48Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "accounts.google.analiseja.site",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T00:33:47Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.oficjalnie.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T00:33:39Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "olx.oficjalnie.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T00:33:37Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "frequent-approach-976984.framer.app",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T00:31:07Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "ct002365.tw1.ru",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T00:29:34Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "mailerserve-104458.square.site",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T00:28:13Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "connect-xfnityaccountsummary.help",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T00:27:14Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "rpntravels.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T00:13:09Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "verify.hengfengyx.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-09T00:12:53Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "allegrolokalnie.dk-oferta9406.sbs",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -125,330 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-08T19:21:12Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "app.hotdelaszaeninea-dancopiaza.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:46:55Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "epicgtx.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:46:55Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "bradesco.usuariomaster.live",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:46:54Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "www.biadigitalatendimento.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:46:52Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "s.id",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:41:59Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "netempresasatendimento.app",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:41:58Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "beneficiosplus.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:41:41Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "canjederecompensas.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:41:40Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "asistenciabancaria.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:41:30Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "portaldepuntos.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:41:29Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "mipuntodecanje.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:41:29Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "suporte-gerentenetempresas.info",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:41:15Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "suporte-gerentenetempresas.app",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:41:15Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "atendimentodigital.org",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:41:12Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "bradesco.atualizaclienteempresa.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:56Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "bradesco.facilidadescliente.info",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:54Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "bradesco.clienteatualizaempresa.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:53Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "bradesco.atualizaclienteempresa.digital",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:49Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "app.melhorcliente.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:44Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "app.melhorcliente.app",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:44Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "app.melhorcliente.pro",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:43Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "bradesco.clienteatualizaempresa.pro",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:43Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "bradesco.facilidadescliente.pro",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:43Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "app.melhorcliente.site",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:42Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "bradesco.clienteatualizaempresa.info",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:42Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "bradesco.facilidadescliente.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:41Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "bradesco.facilidadescliente.digital",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:39Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "acessopj-digital.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:30Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "acesso-pj.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:30Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "acessopessoajuridica.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:30Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "acessopj.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:29Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "bradesco.acessonetempresas.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:29Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "portal.acessopj-digital.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:29Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "app.chatpresente.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:28Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "chatgerente.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:28Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "bradesco.clienteatualizaempresa.digital",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-08T18:40:27Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
