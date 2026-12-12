@@ -4,6 +4,69 @@
     "record_type": "host",
     "record": [
       {
+        "host": "gtpd8.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T06:24:42Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "apgoservca-na2.xyz",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T06:24:41Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.pl-jesienne-oferty-8912.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T02:49:48Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "ingresa.progresandocontigoexclusivo.net",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T01:56:17Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.pl-jesienne-oferty-8912.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T01:51:53Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "registra.evaluacionsegurovialinea.net",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T01:37:46Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.pl-oqloszenie3843879234523764.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T01:21:22Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "allegro.pl-playstation-5-slim-naped.cfd",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -386,69 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-11T21:30:23Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.bezpiecznaplatnosc24.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-11T21:18:57Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.bezpiecznaplatnosc24.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-11T21:18:52Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.hoferta.shop",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-11T20:35:10Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "olx.delivery-paycore.my.id",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-11T19:49:32Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "vinted.pl-ogloszenie697382133.shop",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-11T19:35:05Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "relance-prime-1.kimi.page",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-11T19:25:11Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "www.galabau-heidmuehlen.de",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-11T19:17:08Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
