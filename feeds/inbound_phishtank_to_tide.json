@@ -4,6 +4,330 @@
     "record_type": "host",
     "record": [
       {
+        "host": "allegrolokalnie.pl-paymentdigitalbuy8496.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-13T00:49:33Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "olx.posthost.cyou",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-13T00:36:29Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "interesting-transportation-903339.framer.app",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-13T00:26:54Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "blokfelognn.webflow.io",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-13T00:23:37Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "validar-acceso.freepage.cc",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-13T00:16:11Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "finfo1-65tw.bolt.host",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-13T00:13:30Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "www.allegro-lokalnie.potvrdenie-emailu.click",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T23:59:28Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.questextend.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T23:57:14Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "valerameladzekkq.shop",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T23:35:43Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "olx.ofert94201.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T23:32:26Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.ofert94201.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T23:18:59Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.ofert94201.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T23:18:56Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.hoferta.shop",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T22:54:58Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "vinted.posthost.cyou",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T22:54:48Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.o903090.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T22:52:19Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.pl-kupteraz-oferta.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T22:51:02Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.6879545.lol",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T22:04:07Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.pl-paymentdigitalbuy8496.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T22:04:05Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.ofeta35543fs.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T21:49:24Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.posthost.cyou",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T21:49:23Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.48812931917113.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T21:49:20Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.ofeta35543fs.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T21:49:14Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.offerta.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T21:49:13Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.6879545.lol",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T21:37:31Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro-lokalnie.nebulaoffers.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T20:51:29Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalne.nebulaoffers.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T20:50:30Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.nebulaoffers.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T20:49:20Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "duofactures.bolt.host",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T20:35:20Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "www.portall-stpmex.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T19:39:27Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "olx.ofaie43546.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T19:33:00Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.ofaie43546.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T19:18:11Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.offer82885.shop",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T19:04:20Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "index-page-redirect-2kbe.bolt.host",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T18:35:07Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "website.laraservicestt.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T18:34:13Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "delightvisuals.ro",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T18:33:17Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.glory-sun.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-12T18:23:04Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "allegrolokalnie.e-zakup24.sbs",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -125,330 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-12T15:17:46Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "www-211866.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T15:17:33Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "mmw-inmffm.cfd",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T15:17:02Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "zanvps.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T15:16:33Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "chengrshi.cc",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T15:15:57Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro-lokalnie.potvrdenie-emailu.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T15:08:05Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.potvrdenie-emailu.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T15:07:35Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.potvrdenie-emailu.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T15:00:40Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.e-zakup24.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T14:48:32Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.swieta-2026-85439.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T14:48:29Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.pl-playstation-5-slim-pad-kable.cfd",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T14:33:40Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.offer82885.shop",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T14:18:39Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "www.aletheianoesis.blogspot.mk",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T13:45:18Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "ledgeroriel.site",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T13:45:12Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "quntum-ai.pro",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T13:45:07Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "aletheianoesis.blogspot.am",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T13:45:07Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.hotspringleaf.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T12:50:21Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.borderproven75.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T12:25:58Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "sdfgete.eu.cc",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T12:17:18Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "site-isakejlow.godaddysites.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T12:08:53Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "asdfga.eu.cc",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T12:03:58Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "xaman-wallt-extension.square.site",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T12:02:10Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "intellectual-expectations-212329.framer.app",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T11:58:38Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "att-103161-109671.square.site",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T11:55:57Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "contact-myapp.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T10:03:50Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.napeager.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T09:49:32Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "localauthoritymethod.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T09:37:54Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "vinted.pl111226.shop",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T09:23:59Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "saribasambiental.com.br",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T09:20:43Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "surgicell.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T09:14:50Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "www.customernew.pivotino.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T09:13:28Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.oferta73312.shop",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T08:49:36Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.pl-playstation-5-slim-naped.cfd",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T07:53:33Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "gtpd8.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T06:24:42Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "apgoservca-na2.xyz",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T06:24:41Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.pl-jesienne-oferty-8912.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T02:49:48Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "ingresa.progresandocontigoexclusivo.net",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-12T01:56:17Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
