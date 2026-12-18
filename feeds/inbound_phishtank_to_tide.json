@@ -4,6 +4,105 @@
     "record_type": "host",
     "record": [
       {
+        "host": "monespacesvideos.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-18T05:57:53Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.pl-25159215982193.shop",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-18T05:23:14Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.id4782531.shop",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-18T03:56:35Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.sdddde.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-18T01:18:33Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "www.allegrolokalnie.oreon.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-18T01:18:22Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "olx.ofeta-905435345.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-18T00:33:49Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "kufcoin-help.gitbook.io",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-18T00:23:38Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "liugreliv-app-org.gitbook.io",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-18T00:23:28Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "kucnnlogxn.gitbook.io",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-18T00:23:00Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "coinedsquareloganm.gitbook.io",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-18T00:18:34Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "gemiminngolig.gitbook.io",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-18T00:14:43Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "gls-group.cusnt.icu",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -350,105 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-17T18:41:06Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "mondialtransporteur.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-17T18:34:25Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "mrelay-tracks-colis48.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-17T17:40:12Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.nbbnbb.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-17T17:28:10Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.nbnbnb.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-17T16:37:04Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.obbobo.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-17T16:36:55Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.pl-zimowe-oferty-49814.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-17T16:36:05Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.auth-zakup48364.shop",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-17T16:35:46Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "www.ivarendoxis.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-17T16:30:25Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "myportal-user.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-17T16:28:06Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.pl-237894623678567asdasfgh.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-17T16:19:25Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.nbnbnb.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-17T16:18:34Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
