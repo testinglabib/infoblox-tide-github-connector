@@ -4,6 +4,33 @@
     "record_type": "host",
     "record": [
       {
+        "host": "wvwbancainternacional.eninternet.online",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-18T21:00:18Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "empresasbifpe.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-18T20:21:23Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "simpole.nl",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-18T20:17:08Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "consultalo.alinstante-capitalaprobados.com",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -238,15 +265,6 @@
         "threat_level": 80
       },
       {
-        "host": "jialingzuwu.cfd",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-18T11:42:08Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
         "host": "ninanesrandfar.com",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -431,24 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-18T08:31:31Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "www.brt-rzv.eu.cc",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-18T08:31:21Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "www.brt-rzu.eu.cc",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-18T08:31:02Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
