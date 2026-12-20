@@ -4,6 +4,105 @@
     "record_type": "host",
     "record": [
       {
+        "host": "www.allegro-lokalnie.id2893422.shop",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-20T05:19:28Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "www.allegrolokainie.id2893422.shop",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-20T05:18:58Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro.adwddaw.top",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-20T03:36:37Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.adwddaw.top",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-20T03:34:58Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "web-ledger-live-desktop-cdn.typedream.app",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-20T03:08:15Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "poshmark.3682941.shop",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-20T02:57:06Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "binance.crn452t99.support",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-20T02:55:56Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.pl-234786892348asdbhj.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-20T02:49:54Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "www.allegro.id2893422.shop",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-20T02:18:21Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "microsoft-customer-center.gitbook.io",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-20T02:10:31Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.pl-oferta42304069.top",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-20T00:20:07Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "sign-in-to-junocom-mailbox-100485.weeblysite.com",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -350,105 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-19T17:33:15Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.nbbnbn.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-19T17:32:57Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.nbbnbn.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-19T17:24:37Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "letsexchange.top",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-19T17:22:01Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "bestchange.ru-list.top",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-19T16:58:57Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.oferta-pl.top",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-19T16:54:13Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.shttps.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-19T16:19:32Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.explorelead.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-19T16:19:14Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.funcapital.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-19T15:57:35Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.safasdws.top",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-19T15:35:07Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.safasdws.top",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-19T15:33:59Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.oferta3932.shop",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-19T14:58:58Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
