@@ -103,15 +103,6 @@
         "threat_level": 80
       },
       {
-        "host": "sverssons.cfd",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T14:54:11Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
         "host": "silobydesign.cfd",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -368,6 +359,15 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-20T08:35:30Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "ferma1.top",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-20T08:28:11Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
