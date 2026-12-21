@@ -4,6 +4,24 @@
     "record_type": "host",
     "record": [
       {
+        "host": "bestchange.co.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-21T09:34:10Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "letschange.ru-exchange.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-21T07:05:53Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "allegro.kategoria-43556.cfd",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -229,15 +247,6 @@
         "threat_level": 80
       },
       {
-        "host": "allegrolokalnie.addwbss.top",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T13:28:11Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
         "host": "allegrolokalnie.giant-karma.sbs",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -440,15 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-20T06:06:08Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "multival.site",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T06:03:37Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
