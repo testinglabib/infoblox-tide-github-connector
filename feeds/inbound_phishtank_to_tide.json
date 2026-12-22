@@ -241,7 +241,7 @@
         "host": "allegrolokalnie.tigerswift.sbs",
         "class": "Phishing",
         "property": "Phishing_Generic",
-        "detected": "2026-12-20T13:51:25Z",
+        "detected": "2026-12-20T13:50:08Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
