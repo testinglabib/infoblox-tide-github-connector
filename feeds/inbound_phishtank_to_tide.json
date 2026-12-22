@@ -4,10 +4,37 @@
     "record_type": "host",
     "record": [
       {
+        "host": "bestchane.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-22T06:52:13Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "bestchage.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-22T06:11:59Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "abstract-zone-46tn5qg.shipstatic.com",
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-22T00:36:27Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "pko-bank-poland-casino-legal-play-market.lucky-stors-premium.net",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-21T22:00:04Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
@@ -422,33 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-20T08:18:51Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.seed75.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T08:18:49Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.lionmeta.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T08:18:38Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.beihainews.xyz",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T08:18:37Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
