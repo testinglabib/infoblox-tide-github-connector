@@ -4,6 +4,42 @@
     "record_type": "host",
     "record": [
       {
+        "host": "registrosdesolicitudbcp.site",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-22T16:19:13Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "asesoria-via.click",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-22T15:56:17Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "inciatusolicitudpersonal.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-22T15:19:04Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "viasolicitud.click",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-22T14:11:32Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "bestchane.com",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -413,42 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-20T08:52:42Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "relais-inpost.bolt.host",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T08:35:30Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "ferma1.top",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T08:28:11Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.ezcap81.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T08:18:55Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "www.allegrolokalnie.redfalls.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T08:18:51Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
