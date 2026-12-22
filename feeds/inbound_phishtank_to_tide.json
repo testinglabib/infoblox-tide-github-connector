@@ -4,6 +4,15 @@
     "record_type": "host",
     "record": [
       {
+        "host": "abstract-zone-46tn5qg.shipstatic.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-22T00:36:27Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "baltex.co.com",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -349,7 +358,7 @@
         "host": "allegrolokainie.hero678.sbs",
         "class": "Phishing",
         "property": "Phishing_Generic",
-        "detected": "2026-12-20T09:20:05Z",
+        "detected": "2026-12-20T09:19:04Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
@@ -440,15 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-20T08:18:37Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.snapplace.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T08:18:35Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
