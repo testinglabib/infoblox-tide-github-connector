@@ -4,6 +4,15 @@
     "record_type": "host",
     "record": [
       {
+        "host": "www.dg.gangsnet.online",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-22T23:44:28Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "registrosdesolicitudbcp.site",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -440,15 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-20T08:53:33Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.flexpacific.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T08:52:42Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
