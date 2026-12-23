@@ -445,10 +445,10 @@
         "threat_level": 80
       },
       {
-        "host": "allegro.ezcap81.sbs",
+        "host": "allegro.flexpacific.sbs",
         "class": "Phishing",
         "property": "Phishing_Generic",
-        "detected": "2026-12-20T08:53:33Z",
+        "detected": "2026-12-20T08:52:42Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
