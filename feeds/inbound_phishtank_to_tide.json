@@ -49,15 +49,6 @@
         "threat_level": 80
       },
       {
-        "host": "viasegura.emprendeconexito.click",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-23T12:54:25Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
         "host": "solicitalo.emprendealinstante.click",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -80,6 +71,33 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-23T11:38:59Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "1wmdkd.life",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-23T11:26:41Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "worewin.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-23T10:53:49Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "68-210-145-64.cprapid.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-23T07:34:47Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
@@ -166,6 +184,15 @@
         "threat_level": 80
       },
       {
+        "host": "tracking.taxescope.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-21T17:46:02Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "baltex.co.com",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -206,15 +233,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-20T16:30:08Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.kategoria-43556.cfd",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T16:25:37Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
@@ -431,24 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-20T13:27:53Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.flipasset.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T11:52:01Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.uniquevillage14.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T11:28:51Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
