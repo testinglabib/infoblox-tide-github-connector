@@ -4,6 +4,15 @@
     "record_type": "host",
     "record": [
       {
+        "host": "crypto007.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-24T07:58:23Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "winal.site",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -440,15 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-20T13:28:54Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.giant-karma.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T13:27:53Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
