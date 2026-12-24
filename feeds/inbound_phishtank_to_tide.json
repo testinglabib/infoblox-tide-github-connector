@@ -4,6 +4,60 @@
     "record_type": "host",
     "record": [
       {
+        "host": "soliaprueba.afiliacontlgo.site",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-24T17:59:13Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "app.prestafacil.click",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-24T17:30:04Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "vehicularampliiamos.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-24T17:27:19Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "dineroalinstante.solicitarcreditoperu.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-24T17:25:01Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "empiezatucredi.viazonapersonal.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-24T16:28:08Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "buhtaobmena.cfd",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-24T13:02:21Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "crypto007.sbs",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -395,60 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-20T14:35:52Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "www.france-registre.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T14:35:28Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "olx.udawd.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T14:33:09Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.gustdeal.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T14:24:10Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.tigerswift.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T13:50:08Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.udawd.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T13:29:04Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegro.udawd.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T13:28:54Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
