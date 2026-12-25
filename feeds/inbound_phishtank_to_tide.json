@@ -4,6 +4,15 @@
     "record_type": "host",
     "record": [
       {
+        "host": "btcchange24.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-25T13:09:37Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "moneta365.sbs",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -440,15 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-20T14:52:45Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.pl-oauth784783673.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T14:51:02Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
