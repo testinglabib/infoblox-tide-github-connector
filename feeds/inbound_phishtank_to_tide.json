@@ -4,6 +4,24 @@
     "record_type": "host",
     "record": [
       {
+        "host": "www.waceso.site",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-24T20:37:35Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "prestamosseguroclick.click",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-24T18:10:24Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "soliaprueba.afiliacontlgo.site",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -53,6 +71,15 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-24T13:02:21Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "pko-poland.play-bananza.net",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-24T10:21:40Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
@@ -422,33 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-20T14:50:52Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "tejidossenlana.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T14:50:26Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "gogoxuni.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T14:50:07Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "france-registre.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T14:35:52Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
