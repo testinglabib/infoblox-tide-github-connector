@@ -4,6 +4,15 @@
     "record_type": "host",
     "record": [
       {
+        "host": "wvvw-cliente.asesoriaenlinea-web.click",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-26T12:05:34Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "btcchange24.sbs",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -395,15 +404,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-20T15:59:26Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "thesensationgroup.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T14:56:14Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
