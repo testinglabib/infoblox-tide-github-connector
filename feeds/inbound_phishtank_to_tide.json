@@ -436,19 +436,19 @@
         "threat_level": 80
       },
       {
-        "host": "silobydesign.cfd",
+        "host": "zhuixingjiaoyu.cfd",
         "class": "Phishing",
         "property": "Phishing_Generic",
-        "detected": "2026-12-20T14:53:46Z",
+        "detected": "2026-12-20T14:52:45Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
       },
       {
-        "host": "zhuixingjiaoyu.cfd",
+        "host": "allegrolokalnie.pl-oauth784783673.sbs",
         "class": "Phishing",
         "property": "Phishing_Generic",
-        "detected": "2026-12-20T14:52:45Z",
+        "detected": "2026-12-20T14:51:02Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
