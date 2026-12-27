@@ -4,6 +4,15 @@
     "record_type": "host",
     "record": [
       {
+        "host": "www.xn--bestchnge-b3a.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-27T10:25:41Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "olx.pl-payu-order-7395291.biz.id",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -206,15 +215,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-23T10:53:49Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "68-210-145-64.cprapid.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-23T07:34:47Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
