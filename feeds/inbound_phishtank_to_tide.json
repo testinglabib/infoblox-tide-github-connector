@@ -4,6 +4,24 @@
     "record_type": "host",
     "record": [
       {
+        "host": "all.joaiakapaiker.com",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-26T19:39:43Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "olx.pl-payu-order-7395291.biz.id",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-26T15:00:07Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "wvvw-cliente.asesoriaenlinea-web.click",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -431,24 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-20T14:54:34Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "zhuixingjiaoyu.cfd",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T14:52:45Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.pl-oauth784783673.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-20T14:51:02Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
