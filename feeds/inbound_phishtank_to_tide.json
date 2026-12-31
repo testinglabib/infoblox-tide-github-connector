@@ -4,6 +4,15 @@
     "record_type": "host",
     "record": [
       {
+        "host": "pruebas.panacea-icono.org",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2026-12-30T20:39:33Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "103.67.252.164.nip.io",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -313,7 +322,7 @@
         "host": "ojig.eu.cc",
         "class": "Phishing",
         "property": "Phishing_Generic",
-        "detected": "2026-12-30T07:07:29Z",
+        "detected": "2026-12-30T07:07:23Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
@@ -440,15 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-30T02:28:01Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokainie.order3194.shop",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-30T01:53:33Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
