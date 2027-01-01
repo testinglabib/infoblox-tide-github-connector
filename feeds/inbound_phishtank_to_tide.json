@@ -4,6 +4,24 @@
     "record_type": "host",
     "record": [
       {
+        "host": "vinted.pl-offerta-59215-47011-23317-30858.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2027-01-01T03:40:28Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2027-01-01T02:25:30Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "allegrolokalnie.pi-ogioszenie152063.top",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -40,15 +58,6 @@
         "threat_level": 80
       },
       {
-        "host": "allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-31T21:25:21Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
         "host": "allegro.8i49032f023f-0d129.forum",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -80,15 +89,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2026-12-31T20:23:35Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "vinted.pl-offerta-59215-47011-23317-30858.sbs",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-31T19:43:15Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
