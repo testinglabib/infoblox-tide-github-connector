@@ -4,6 +4,24 @@
     "record_type": "host",
     "record": [
       {
+        "host": "allegrolokalnie.pl-oferta9575424.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2027-01-02T13:21:29Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokalnie.rok-73294-2027.sbs",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2027-01-02T12:49:52Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "hub-suietccdn.systeme.io",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -431,24 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2027-01-01T09:51:30Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "obmenof.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2027-01-01T09:51:00Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "papachange.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2027-01-01T09:50:30Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
