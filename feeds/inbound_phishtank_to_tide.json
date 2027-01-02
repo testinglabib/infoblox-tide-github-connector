@@ -4,6 +4,42 @@
     "record_type": "host",
     "record": [
       {
+        "host": "allegrolokalnie.pldmvc.top",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2027-01-02T06:20:07Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegro-lokalnie.order28498.shop",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2027-01-02T02:05:27Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "allegrolokainie.order28498.shop",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2027-01-02T02:05:20Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
+        "host": "www.allegrolokalnie.80a58208d44f1782407e2a4521629661.xyz",
+        "class": "Phishing",
+        "property": "Phishing_Generic",
+        "detected": "2027-01-02T00:48:20Z",
+        "duration": "7d",
+        "confidence": 80,
+        "threat_level": 80
+      },
+      {
         "host": "www.allegrolokainie.80a58208d44f1782407e2a4521629661.xyz",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -400,15 +436,6 @@
         "threat_level": 80
       },
       {
-        "host": "kyokai.ccwu.cc",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2027-01-01T05:54:30Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
         "host": "bjsnjg.com",
         "class": "Phishing",
         "property": "Phishing_Generic",
@@ -422,33 +449,6 @@
         "class": "Phishing",
         "property": "Phishing_Generic",
         "detected": "2027-01-01T05:08:46Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "site-ffoy5i65m.godaddysites.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2027-01-01T05:04:18Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "hispeedmail00.flazio.com",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2027-01-01T05:03:33Z",
-        "duration": "7d",
-        "confidence": 80,
-        "threat_level": 80
-      },
-      {
-        "host": "allegrolokalnie.pi-ogioszenie152063.top",
-        "class": "Phishing",
-        "property": "Phishing_Generic",
-        "detected": "2026-12-31T22:50:39Z",
         "duration": "7d",
         "confidence": 80,
         "threat_level": 80
